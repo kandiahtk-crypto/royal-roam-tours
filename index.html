@@ -45,4 +45,448 @@
       display: flex;
     }
     body.photo-setup-active .photo-frame {
-      outline: 2px dashed #B89644
+      outline: 2px dashed #B89644;
+      outline-offset: -4px;
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-gold/20 selection:text-navy">
+
+  <!-- Top Partner Announcement Bar -->
+  <div class="bg-navy text-ivory text-xs py-2 px-4 border-b border-white/10">
+    <div class="max-w-6xl mx-auto flex items-center justify-center sm:justify-between gap-2 text-center">
+      <p class="tracking-wide truncate">
+        <span class="text-goldLight font-semibold">GetYourGuide Partner</span>
+        <span class="mx-1.5 text-white/40">•</span>
+        <span>Max 16 Guests</span>
+        <span class="mx-1.5 text-white/40">•</span>
+        <span>24h Free Cancellation</span>
+      </p>
+      <p class="hidden sm:block text-white/80">Departs Green Line Coach Station, Victoria</p>
+    </div>
+  </div>
+
+  <!-- Clean Single-Row Sticky Header -->
+  <header class="sticky top-0 z-40 bg-ivory/95 backdrop-blur-md border-b border-borderWarm">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 sm:h-20 flex items-center justify-between gap-3">
+      <a href="#" class="flex items-center gap-2.5 min-w-0 shrink-0">
+        <svg class="w-6 h-6 text-gold shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"><path d="M3 17h18M5 17l-1.5-8 5.5 3.5L12 6l3 6.5L20.5 9 19 17H5z" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <div class="min-w-0">
+          <span class="font-serif font-bold text-base sm:text-xl tracking-wide text-navy whitespace-nowrap block leading-none">ROYAL ROAM TOURS</span>
+          <span class="hidden md:block text-[10px] uppercase tracking-[0.2em] text-gold font-semibold mt-1">Boutique Small-Group UK Excursions</span>
+        </div>
+      </a>
+      <nav class="hidden lg:flex items-center gap-7 text-sm font-medium text-charcoal">
+        <a href="#highlights" class="hover:text-gold transition-colors">Lacock &amp; Bath</a>
+        <a href="#chapters" class="hover:text-gold transition-colors">4-Stop Itinerary</a>
+        <a href="#coach" class="hover:text-gold transition-colors">16-Seat Coach</a>
+        <a href="#reserve" class="hover:text-gold transition-colors">Departure &amp; Charter</a>
+      </nav>
+      <div class="flex items-center gap-2 shrink-0">
+        <a href="https://www.getyourguide.com/lacock-l92597/from-london-windsor-stonehenge-lacock-bath-day-trip-t1580117/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 bg-navy hover:bg-navyLight text-ivory text-xs sm:text-sm font-semibold px-3.5 sm:px-4 py-2 sm:py-2.5 rounded-full transition-colors whitespace-nowrap shadow-sm">
+          <span>GetYourGuide</span>
+          <svg class="w-3.5 h-3.5 text-goldLight" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+        </a>
+        <button id="mobileMenuBtn" type="button" aria-label="Open menu" class="lg:hidden p-2 rounded-lg border border-borderWarm text-navy hover:bg-ivoryWarm transition-colors">
+          <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
+        </button>
+      </div>
+    </div>
+    <div id="mobileMenu" class="hidden lg:hidden bg-ivory border-t border-borderWarm px-4 py-4 space-y-3">
+      <a href="#highlights" class="block py-1.5 text-sm font-medium text-navy hover:text-gold">Lacock &amp; Georgian Bath Gallery</a>
+      <a href="#chapters" class="block py-1.5 text-sm font-medium text-navy hover:text-gold">4-Stop Itinerary</a>
+      <a href="#coach" class="block py-1.5 text-sm font-medium text-navy hover:text-gold">16-Seater Executive Mini-Coach</a>
+      <a href="#reserve" class="block py-1.5 text-sm font-medium text-navy hover:text-gold">Departure Details &amp; Private Charter</a>
+    </div>
+  </header>
+
+  <!-- Editorial Hero Section -->
+  <section class="pt-8 pb-12 sm:pt-14 sm:pb-16 px-4 sm:px-6 border-b border-borderWarm">
+    <div class="max-w-6xl mx-auto">
+      <div class="flex flex-wrap items-center justify-between gap-2 pb-4 mb-6 border-b border-borderWarm text-[11px] uppercase tracking-[0.18em] text-slateMuted font-semibold">
+        <span>Dispatch No. 01 — Flagship Full-Day Route</span>
+        <span>Departing London • Strictly Max 16 Guests</span>
+      </div>
+      <div class="grid lg:grid-cols-12 gap-8 lg:gap-12 items-center">
+        <div class="lg:col-span-6 space-y-6">
+          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-ivoryWarm border border-borderWarm text-xs font-semibold text-navy">
+            <span class="w-2 h-2 rounded-full bg-gold"></span>
+            <span>Maximum 16 Guests • 16-Seater Executive Mini-Coach</span>
+          </div>
+          <h1 class="font-serif text-4xl sm:text-5xl lg:text-[3.4rem] font-bold text-navy leading-[1.08] tracking-tight">Windsor, Stonehenge, Lacock <span class="italic font-normal text-gold">&amp;</span> Bath.</h1>
+          <p class="text-base sm:text-lg text-charcoal/90 leading-relaxed">Four quintessential chapters of English heritage in one unhurried day. Travel in an intimate 16-guest executive mini-coach—reaching narrow National Trust lanes in Lacock where full-size double-decker coaches simply cannot go.</p>
+          <div class="grid grid-cols-3 gap-3 pt-2 pb-2 border-y border-borderWarm">
+            <div>
+              <p class="text-[11px] uppercase tracking-wider text-slateMuted font-semibold">Group Size</p>
+              <p class="font-serif text-lg sm:text-xl font-bold text-navy mt-0.5">Max 16 Pax</p>
+            </div>
+            <div>
+              <p class="text-[11px] uppercase tracking-wider text-slateMuted font-semibold">Duration</p>
+              <p class="font-serif text-lg sm:text-xl font-bold text-navy mt-0.5">~12 Hours</p>
+            </div>
+            <div>
+              <p class="text-[11px] uppercase tracking-wider text-slateMuted font-semibold">GetYourGuide</p>
+              <p class="font-serif text-lg sm:text-xl font-bold text-navy mt-0.5">From £119</p>
+            </div>
+          </div>
+          <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 pt-1">
+            <a href="https://www.getyourguide.com/lacock-l92597/from-london-windsor-stonehenge-lacock-bath-day-trip-t1580117/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 bg-navy hover:bg-navyLight text-ivory font-semibold px-6 py-3.5 rounded-xl transition-colors shadow-sm text-sm sm:text-base">
+              <span>Book on GetYourGuide — From £119</span>
+              <svg class="w-4 h-4 text-goldLight" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
+            </a>
+            <button type="button" onclick="openTimetableModal()" class="inline-flex items-center justify-center gap-2 bg-ivoryWarm hover:bg-borderWarm/60 text-navy border border-borderWarm font-semibold px-5 py-3.5 rounded-xl transition-colors text-sm sm:text-base"><span>View Full Timetable</span></button>
+          </div>
+        </div>
+        <div class="lg:col-span-6">
+          <div class="relative rounded-2xl overflow-hidden border border-borderWarm bg-ivoryWarm shadow-md photo-frame">
+            <div class="photo-badge absolute top-3 left-3 z-10 bg-navy/90 text-ivory text-[11px] font-mono px-2.5 py-1 rounded">images/georgian-bath-hero.jpg (16:10)</div>
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Royal_Crescent_in_Bath%2C_Somerset%2C_England.jpg/1280px-Royal_Crescent_in_Bath%2C_Somerset%2C_England.jpg" alt="The Royal Crescent in Georgian Bath, Somerset" class="w-full aspect-[16/10] object-cover" />
+            <div class="p-4 sm:p-5 bg-white flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+              <div>
+                <p class="text-[11px] uppercase tracking-widest text-gold font-bold">Featured Stop • Chapter IV</p>
+                <p class="font-serif text-base sm:text-lg font-semibold text-navy">The Royal Crescent, Georgian Bath</p>
+              </div>
+              <span class="text-xs text-slateMuted">UNESCO World Heritage City</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Visual Showcase: Lacock Village & Georgian Bath -->
+  <section id="highlights" class="py-12 sm:py-16 px-4 sm:px-6 bg-ivoryWarm/60 border-b border-borderWarm">
+    <div class="max-w-6xl mx-auto">
+      <div class="max-w-2xl mb-8 sm:mb-10">
+        <p class="text-xs uppercase tracking-[0.2em] text-gold font-bold mb-2">Small-Group Advantage</p>
+        <h2 class="font-serif text-3xl sm:text-4xl font-bold text-navy">Lacock Village &amp; Georgian Bath</h2>
+        <p class="text-sm sm:text-base text-slateMuted mt-2 leading-relaxed">Because we cap every departure at 16 guests in an agile executive mini-coach, we glide straight into preserved Wiltshire villages and Georgian crescents with unhurried walking time at both.</p>
+      </div>
+      <div class="grid md:grid-cols-2 gap-6 sm:gap-8">
+        <article class="bg-white rounded-2xl overflow-hidden border border-borderWarm shadow-sm photo-frame">
+          <div class="relative">
+            <div class="photo-badge absolute top-3 left-3 z-10 bg-navy/90 text-ivory text-[11px] font-mono px-2.5 py-1 rounded">images/lacock-village.jpg (16:10)</div>
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/Church_Street%2C_Lacock_-_geograph.org.uk_-_2563434.jpg/1280px-Church_Street%2C_Lacock_-_geograph.org.uk_-_2563434.jpg" alt="Historic honey-stone cottages along Church Street in Lacock Village, Wiltshire" class="w-full aspect-[16/10] object-cover" />
+          </div>
+          <div class="p-5 sm:p-6">
+            <div class="flex items-center justify-between text-xs font-semibold text-gold uppercase tracking-wider mb-1.5">
+              <span>National Trust Village • Wiltshire</span>
+              <span>45 Mins Guided Stroll</span>
+            </div>
+            <h3 class="font-serif text-2xl font-bold text-navy">Lacock Village</h3>
+            <p class="text-sm text-charcoal/85 mt-2 leading-relaxed">Step onto cobbled lanes lined with 13th-century timber-framed and limestone cottages—famously untouched by modern power lines and featured in <em>Harry Potter</em>, <em>Pride and Prejudice</em>, and <em>Downton Abbey</em>.</p>
+          </div>
+        </article>
+
+        <article class="bg-white rounded-2xl overflow-hidden border border-borderWarm shadow-sm photo-frame">
+          <div class="relative">
+            <div class="photo-badge absolute top-3 left-3 z-10 bg-navy/90 text-ivory text-[11px] font-mono px-2.5 py-1 rounded">images/georgian-bath.jpg (16:10)</div>
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/86/Bath_Abbey_from_the_south-east.jpg/1280px-Bath_Abbey_from_the_south-east.jpg" alt="Bath Abbey and honey-colored Georgian Bath stone architecture" class="w-full aspect-[16/10] object-cover" />
+          </div>
+          <div class="p-5 sm:p-6">
+            <div class="flex items-center justify-between text-xs font-semibold text-gold uppercase tracking-wider mb-1.5">
+              <span>Somerset • UNESCO Heritage</span>
+              <span>1+ Hr Walking &amp; Free Time</span>
+            </div>
+            <h3 class="font-serif text-2xl font-bold text-navy">Georgian Bath</h3>
+            <p class="text-sm text-charcoal/85 mt-2 leading-relaxed">Admire golden Bath stone terraces, Pulteney Bridge, the Royal Crescent, and Bath Abbey on a curated orientation walk—including iconic <em>Bridgerton</em> filming squares—with free time to explore.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4-Stop Editorial Chapter Breakdown -->
+  <section id="chapters" class="py-12 sm:py-16 px-4 sm:px-6 border-b border-borderWarm">
+    <div class="max-w-6xl mx-auto">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-8 sm:mb-10">
+        <div>
+          <p class="text-xs uppercase tracking-[0.2em] text-gold font-bold mb-2">The Complete Day Route</p>
+          <h2 class="font-serif text-3xl sm:text-4xl font-bold text-navy">Four Chapters in One Day</h2>
+        </div>
+        <button type="button" onclick="openTimetableModal()" class="self-start sm:self-auto text-sm font-semibold text-navy hover:text-gold underline underline-offset-4">Open Hour-by-Hour Schedule →</button>
+      </div>
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div class="bg-white rounded-2xl border border-borderWarm overflow-hidden flex flex-col photo-frame">
+          <div class="relative">
+            <div class="photo-badge absolute top-2.5 left-2.5 z-10 bg-navy/90 text-ivory text-[10px] font-mono px-2 py-0.5 rounded">images/windsor.jpg</div>
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/Windsor_Castle_at_Sunset_-_Nov_2006.jpg/800px-Windsor_Castle_at_Sunset_-_Nov_2006.jpg" alt="Windsor Castle Round Tower and battlements" class="w-full aspect-[4/3] object-cover" />
+          </div>
+          <div class="p-5 flex-1 flex flex-col">
+            <span class="text-[11px] font-bold uppercase tracking-widest text-gold">Chapter I • ~2 Hours</span>
+            <h3 class="font-serif text-xl font-bold text-navy mt-1">Royal Windsor</h3>
+            <p class="text-sm text-charcoal/85 mt-2 leading-relaxed flex-1">Stroll the historic royal town beneath the world’s oldest and largest inhabited castle, browse Windsor Royal Station, or enter Windsor Castle (optional admission).</p>
+          </div>
+        </div>
+
+        <div class="bg-white rounded-2xl border border-borderWarm overflow-hidden flex flex-col photo-frame">
+          <div class="relative">
+            <div class="photo-badge absolute top-2.5 left-2.5 z-10 bg-navy/90 text-ivory text-[10px] font-mono px-2 py-0.5 rounded">images/stonehenge.jpg</div>
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Stonehenge2007_07_30.jpg/800px-Stonehenge2007_07_30.jpg" alt="Stonehenge standing stones on Salisbury Plain" class="w-full aspect-[4/3] object-cover" />
+          </div>
+          <div class="p-5 flex-1 flex flex-col">
+            <span class="text-[11px] font-bold uppercase tracking-widest text-gold">Chapter II • ~1.5 Hours</span>
+            <h3 class="font-serif text-xl font-bold text-navy mt-1">Stonehenge</h3>
+            <p class="text-sm text-charcoal/85 mt-2 leading-relaxed flex-1">Stand before the Neolithic stone circle on Salisbury Plain and explore the world-class visitor exhibition (stone circle entry ticket optional).</p>
+          </div>
+        </div>
+
+        <div class="bg-white rounded-2xl border border-borderWarm overflow-hidden flex flex-col photo-frame">
+          <div class="relative">
+            <div class="photo-badge absolute top-2.5 left-2.5 z-10 bg-navy/90 text-ivory text-[10px] font-mono px-2 py-0.5 rounded">images/lacock-stop.jpg</div>
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/High_Street%2C_Lacock_-_geograph.org.uk_-_2563452.jpg/800px-High_Street%2C_Lacock_-_geograph.org.uk_-_2563452.jpg" alt="High Street in Lacock Village, Wiltshire" class="w-full aspect-[4/3] object-cover" />
+          </div>
+          <div class="p-5 flex-1 flex flex-col">
+            <span class="text-[11px] font-bold uppercase tracking-widest text-gold">Chapter III • ~45 Mins</span>
+            <h3 class="font-serif text-xl font-bold text-navy mt-1">Lacock Village</h3>
+            <p class="text-sm text-charcoal/85 mt-2 leading-relaxed flex-1">Enjoy a guided walk past medieval stone cottages, the 14th-century tithe barn, and famous period-drama filming locations in this unspoiled village.</p>
+          </div>
+        </div>
+
+        <div class="bg-white rounded-2xl border border-borderWarm overflow-hidden flex flex-col photo-frame">
+          <div class="relative">
+            <div class="photo-badge absolute top-2.5 left-2.5 z-10 bg-navy/90 text-ivory text-[10px] font-mono px-2 py-0.5 rounded">images/bath-stop.jpg</div>
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Royal_Crescent_in_Bath%2C_Somerset%2C_England.jpg/800px-Royal_Crescent_in_Bath%2C_Somerset%2C_England.jpg" alt="Georgian architecture at the Royal Crescent in Bath" class="w-full aspect-[4/3] object-cover" />
+          </div>
+          <div class="p-5 flex-1 flex flex-col">
+            <span class="text-[11px] font-bold uppercase tracking-widest text-gold">Chapter IV • ~1.5 Hours</span>
+            <h3 class="font-serif text-xl font-bold text-navy mt-1">Georgian Bath</h3>
+            <p class="text-sm text-charcoal/85 mt-2 leading-relaxed flex-1">Follow your driver-guide past Bath Abbey, Pulteney Bridge, and The Circus before enjoying free time in the heart of Georgian Bath.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 16-Seater Executive Mini-Coach & Inclusions -->
+  <section id="coach" class="py-12 sm:py-16 px-4 sm:px-6 bg-ivoryWarm/50 border-b border-borderWarm">
+    <div class="max-w-6xl mx-auto grid lg:grid-cols-12 gap-8 items-center">
+      <div class="lg:col-span-7 space-y-5">
+        <p class="text-xs uppercase tracking-[0.2em] text-gold font-bold">Strictly 16 Passengers Maximum</p>
+        <h2 class="font-serif text-3xl sm:text-4xl font-bold text-navy">Travel in an Intimate 16-Seater Executive Mini-Coach</h2>
+        <p class="text-sm sm:text-base text-charcoal/90 leading-relaxed">We never merge groups onto 50-seat coaches. Every Royal Roam departure is limited to 16 guests aboard a modern Mercedes-Benz Sprinter executive mini-coach driven by an experienced British tour driver-guide.</p>
+        <div class="grid sm:grid-cols-2 gap-4 pt-2">
+          <div class="bg-white p-4 rounded-xl border border-borderWarm">
+            <p class="font-serif font-bold text-navy text-base">Included in Your Fare</p>
+            <ul class="mt-2.5 space-y-2 text-sm text-charcoal/85">
+              <li class="flex items-start gap-2"><span class="text-gold font-bold">✓</span><span>Round-trip 16-seat executive mini-coach transport</span></li>
+              <li class="flex items-start gap-2"><span class="text-gold font-bold">✓</span><span>Live English-speaking driver-guide commentary</span></li>
+              <li class="flex items-start gap-2"><span class="text-gold font-bold">✓</span><span>Guided walking tours in Lacock &amp; Georgian Bath</span></li>
+              <li class="flex items-start gap-2"><span class="text-gold font-bold">✓</span><span>Climate control, panoramic windows &amp; USB ports</span></li>
+            </ul>
+          </div>
+
+          <div class="bg-white p-4 rounded-xl border border-borderWarm">
+            <p class="font-serif font-bold text-navy text-base">Flexible Optional Extras</p>
+            <ul class="mt-2.5 space-y-2 text-sm text-charcoal/85">
+              <li class="flex items-start gap-2"><span class="text-slateMuted">•</span><span>Windsor Castle entry ticket (optional on the day)</span></li>
+              <li class="flex items-start gap-2"><span class="text-slateMuted">•</span><span>Stonehenge stone circle entry ticket (optional)</span></li>
+              <li class="flex items-start gap-2"><span class="text-slateMuted">•</span><span>Lunch &amp; refreshments at local pubs or cafés</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div id="reserve" class="lg:col-span-5">
+        <div class="bg-navy text-ivory rounded-2xl p-6 sm:p-8 shadow-lg space-y-6">
+          <div>
+            <span class="text-xs uppercase tracking-[0.2em] text-goldLight font-semibold">Official Marketplace Booking</span>
+            <h3 class="font-serif text-2xl sm:text-3xl font-bold mt-1">Reserve Your Seats</h3>
+            <p class="text-sm text-white/80 mt-2 leading-relaxed">Individual and small-group seats are booked securely through our official GetYourGuide listing with instant mobile confirmation and free cancellation up to 24 hours before departure.</p>
+          </div>
+          <div class="bg-white/10 rounded-xl p-4 space-y-1.5 text-sm">
+            <div class="flex justify-between"><span class="text-white/75">Departure Point</span><span class="font-semibold text-right">Green Line Coach Station, Victoria</span></div>
+            <div class="flex justify-between"><span class="text-white/75">Max Capacity</span><span class="font-semibold text-goldLight">16 Guests Only</span></div>
+            <div class="flex justify-between"><span class="text-white/75">Scheduled Rate</span><span class="font-semibold">From £119 per person</span></div>
+          </div>
+          <div class="space-y-3">
+            <a href="https://www.getyourguide.com/lacock-l92597/from-london-windsor-stonehenge-lacock-bath-day-trip-t1580117/" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-2 bg-gold hover:bg-goldLight text-navy font-bold py-3.5 px-5 rounded-xl transition-colors text-sm sm:text-base">
+              <span>Check Availability on GetYourGuide</span>
+              <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+            </a>
+            <button type="button" onclick="openCharterModal()" class="w-full inline-flex items-center justify-center gap-2 bg-transparent hover:bg-white/10 text-ivory border border-white/25 font-medium py-3 px-5 rounded-xl transition-colors text-xs sm:text-sm"><span>Private 16-Seat Mini-Coach Charter Inquiry</span></button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Minimalist Footer -->
+  <footer class="py-10 px-4 sm:px-6 bg-ivory text-sm text-slateMuted">
+    <div class="max-w-6xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4">
+      <div class="text-center sm:text-left">
+        <p class="font-serif font-bold text-navy text-base">ROYAL ROAM TOURS</p>
+        <p class="text-xs mt-0.5">Boutique Small-Group UK Excursions • Maximum 16 Guests per Departure</p>
+      </div>
+      <div class="flex flex-wrap items-center justify-center gap-4 text-xs">
+        <a href="https://www.getyourguide.com/lacock-l92597/from-london-windsor-stonehenge-lacock-bath-day-trip-t1580117/" target="_blank" rel="noopener noreferrer" class="font-semibold text-navy hover:text-gold">GetYourGuide Listing</a>
+        <span>•</span>
+        <button type="button" onclick="openCharterModal()" class="hover:text-navy">Private Charter</button>
+        <span>•</span>
+        <button id="photoToggleBtn" type="button" onclick="togglePhotoSetup()" class="px-2.5 py-1 rounded border border-borderWarm bg-ivoryWarm text-navy font-medium hover:border-gold transition-colors">Photo Setup Mode: Off</button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Hour-by-Hour Timetable Modal -->
+  <div id="timetableModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-navy/70 backdrop-blur-xs p-4">
+    <div class="bg-ivory border border-borderWarm rounded-2xl max-w-lg w-full max-h-[90vh] overflow-y-auto p-6 shadow-2xl">
+      <div class="flex items-start justify-between gap-4 pb-4 border-b border-borderWarm">
+        <div>
+          <p class="text-[11px] uppercase tracking-widest text-gold font-bold">Max 16 Guests • Daily Schedule</p>
+          <h3 class="font-serif text-2xl font-bold text-navy mt-0.5">Windsor, Stonehenge, Lacock &amp; Bath</h3>
+        </div>
+        <button type="button" onclick="closeTimetableModal()" class="p-1.5 rounded-lg text-slateMuted hover:text-navy hover:bg-ivoryWarm"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg></button>
+      </div>
+      <ol class="mt-5 space-y-4 text-sm">
+        <li class="flex gap-3">
+          <span class="font-mono text-xs font-bold text-gold w-16 shrink-0 pt-0.5">07:30</span>
+          <div>
+            <p class="font-semibold text-navy">Depart London Victoria</p>
+            <p class="text-slateMuted text-xs mt-0.5">Board your 16-seater executive mini-coach at Green Line Coach Station, Bulleid Way.</p>
+          </div>
+        </li>
+        <li class="flex gap-3">
+          <span class="font-mono text-xs font-bold text-gold w-16 shrink-0 pt-0.5">08:30</span>
+          <div>
+            <p class="font-semibold text-navy">Royal Windsor (~2 Hours)</p>
+            <p class="text-slateMuted text-xs mt-0.5">Explore Windsor town or enter Windsor Castle (optional admission).</p>
+          </div>
+        </li>
+        <li class="flex gap-3">
+          <span class="font-mono text-xs font-bold text-gold w-16 shrink-0 pt-0.5">11:45</span>
+          <div>
+            <p class="font-semibold text-navy">Stonehenge (~1.5 Hours)</p>
+            <p class="text-slateMuted text-xs mt-0.5">Visit the prehistoric monument on Salisbury Plain (ticket optional).</p>
+          </div>
+        </li>
+        <li class="flex gap-3">
+          <span class="font-mono text-xs font-bold text-gold w-16 shrink-0 pt-0.5">14:15</span>
+          <div>
+            <p class="font-semibold text-navy">Lacock Village (~45 Mins)</p>
+            <p class="text-slateMuted text-xs mt-0.5">Guided village walk through National Trust cottages and film locations.</p>
+          </div>
+        </li>
+        <li class="flex gap-3">
+          <span class="font-mono text-xs font-bold text-gold w-16 shrink-0 pt-0.5">15:45</span>
+          <div>
+            <p class="font-semibold text-navy">Georgian Bath (~1.5 Hours)</p>
+            <p class="text-slateMuted text-xs mt-0.5">Guided walking orientation past Bath Abbey &amp; Royal Crescent plus free time.</p>
+          </div>
+        </li>
+        <li class="flex gap-3">
+          <span class="font-mono text-xs font-bold text-gold w-16 shrink-0 pt-0.5">19:30</span>
+          <div>
+            <p class="font-semibold text-navy">Return to London Victoria</p>
+            <p class="text-slateMuted text-xs mt-0.5">Drop-off back at Victoria Coach Station (traffic permitting).</p>
+          </div>
+        </li>
+      </ol>
+      <div class="mt-6 pt-4 border-t border-borderWarm">
+        <a href="https://www.getyourguide.com/lacock-l92597/from-london-windsor-stonehenge-lacock-bath-day-trip-t1580117/" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-2 bg-navy hover:bg-navyLight text-ivory font-semibold py-3 px-4 rounded-xl transition-colors text-sm"><span>Book on GetYourGuide — From £119</span></a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Private 16-Seat Charter Modal -->
+  <div id="charterModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-navy/70 backdrop-blur-xs p-4">
+    <div class="bg-ivory border border-borderWarm rounded-2xl max-w-md w-full p-6 shadow-2xl">
+      <div class="flex items-start justify-between gap-4 pb-3 border-b border-borderWarm">
+        <div>
+          <p class="text-[11px] uppercase tracking-widest text-gold font-bold">Bespoke Group Hire</p>
+          <h3 class="font-serif text-2xl font-bold text-navy mt-0.5">Private 16-Seat Charter</h3>
+        </div>
+        <button type="button" onclick="closeCharterModal()" class="p-1.5 rounded-lg text-slateMuted hover:text-navy hover:bg-ivoryWarm"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg></button>
+      </div>
+      <form id="charterForm" onsubmit="submitCharter(event)" class="mt-4 space-y-3.5 text-sm">
+        <div>
+          <label class="block text-xs font-semibold text-navy mb-1">Full Name</label>
+          <input type="text" required placeholder="Jane Smith" class="w-full px-3.5 py-2.5 rounded-xl border border-borderWarm bg-white focus:outline-none focus:border-gold" />
+        </div>
+        <div>
+          <label class="block text-xs font-semibold text-navy mb-1">Email Address</label>
+          <input type="email" required placeholder="jane@example.com" class="w-full px-3.5 py-2.5 rounded-xl border border-borderWarm bg-white focus:outline-none focus:border-gold" />
+        </div>
+        <div class="grid grid-cols-2 gap-3">
+          <div>
+            <label class="block text-xs font-semibold text-navy mb-1">Preferred Date</label>
+            <input type="date" required class="w-full px-3 py-2.5 rounded-xl border border-borderWarm bg-white focus:outline-none focus:border-gold" />
+          </div>
+          <div>
+            <label class="block text-xs font-semibold text-navy mb-1">Group Size</label>
+            <select class="w-full px-3 py-2.5 rounded-xl border border-borderWarm bg-white focus:outline-none focus:border-gold">
+              <option>1–8 Guests (Private 16-Seater)</option>
+              <option>9–16 Guests (Private 16-Seater)</option>
+            </select>
+          </div>
+        </div>
+        <div>
+          <label class="block text-xs font-semibold text-navy mb-1">Pickup Preference &amp; Notes</label>
+          <textarea rows="2" placeholder="Central London hotel or Heathrow pickup for Windsor, Stonehenge, Lacock & Bath..." class="w-full px-3.5 py-2 rounded-xl border border-borderWarm bg-white focus:outline-none focus:border-gold"></textarea>
+        </div>
+        <button type="submit" class="w-full bg-navy hover:bg-navyLight text-ivory font-semibold py-3 rounded-xl transition-colors">
+          Open Email Draft
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <script>
+    const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    mobileMenuBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+
+    function openTimetableModal() {
+      const m = document.getElementById('timetableModal');
+      m.classList.remove('hidden');
+      m.classList.add('flex');
+    }
+    function closeTimetableModal() {
+      const m = document.getElementById('timetableModal');
+      m.classList.add('hidden');
+      m.classList.remove('flex');
+    }
+
+    function openCharterModal() {
+      const m = document.getElementById('charterModal');
+      m.classList.remove('hidden');
+      m.classList.add('flex');
+    }
+    function closeCharterModal() {
+      const m = document.getElementById('charterModal');
+      m.classList.add('hidden');
+      m.classList.remove('flex');
+    }
+    function submitCharter(event) {
+      event.preventDefault();
+
+      const form = event.currentTarget;
+      const name = form.querySelector('input[type="text"]').value;
+      const email = form.querySelector('input[type="email"]').value;
+      const date = form.querySelector('input[type="date"]').value;
+      const groupSize = form.querySelector('select').value;
+      const notes = form.querySelector('textarea').value;
+
+      const subject = encodeURIComponent('Royal Roam Tours private charter enquiry');
+      const body = encodeURIComponent([
+        `Name: ${name}`,
+        `Email: ${email}`,
+        `Preferred date: ${date}`,
+        `Group size: ${groupSize}`,
+        '',
+        'Pickup preference and notes:',
+        notes,
+      ].join('\r\n'));
+
+      window.location.href = `mailto:royalroamuk@gmail.com?subject=${subject}&body=${body}`;
+    }
+
+    function togglePhotoSetup() {
+      document.body.classList.toggle('photo-setup-active');
+      const isActive = document.body.classList.contains('photo-setup-active');
+      document.getElementById('photoToggleBtn').textContent = `Photo Setup Mode: ${isActive ? 'On' : 'Off'}`;
+    }
+  </script>
+</body>
+</html>
