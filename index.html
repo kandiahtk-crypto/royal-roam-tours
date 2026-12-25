@@ -75,7 +75,210 @@ body{font-family:var(--serif);font-weight:300;-moz-osx-font-smoothing:grayscale}
 .bath-play span{border:1px solid;border-radius:50%;padding-left:2px;width:34px;line-height:32px;flex:none}
 .bath-play:focus-visible{outline:3px solid white;outline-offset:-4px}
 .bath-source{font:12px/1.6 var(--sans);margin:9px 0;color:#554e45}.bath-source a{text-decoration:underline}
-</style></head><body>
+</style><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500&display=swap">
+<style id="royal-roam-monochrome">
+/* Royal Roam Tours — White & Black Luxury Theme | 25 December 2026.
+   Design-only update; preserves existing content, links, booking journeys, and scripts. */
+:root {
+  --ivory:#FFFFFF;
+  --stone:#F8F7F5;
+  --ink:#161616;
+  --red:#161616;
+  --taupe:#55524E;
+  --line:#E8E6E3;
+  --cta:#111111;
+  --sans:'DM Sans',Arial,sans-serif;
+  --serif:'Cormorant Garamond',Georgia,serif;
+}
+html {scroll-padding-top:100px}
+body {
+  background:#fff;
+  color:#171717;
+  font:400 16px/1.75 var(--sans);
+  letter-spacing:0;
+  -webkit-font-smoothing:antialiased;
+}
+a { text-underline-offset:3px }
+header {
+  background:rgba(255,255,255,.98);
+  border-bottom:1px solid #EAE9E7;
+  box-shadow:0 1px 0 rgba(0,0,0,.01);
+}
+.header-inner {max-width:1216px;height:94px;color:#151515;gap:12px}
+.header-inner .brand {
+  color:#101010;
+  font:500 17px/1.25 var(--sans);
+  letter-spacing:.27em;
+}
+.header-inner .brand:before {height:1px;width:26px;background:#111;margin-bottom:8px}
+.header-inner .brand small {color:#66615E;letter-spacing:.23em;font-size:8px;font-weight:400}
+.header-inner .inquire {color:#111;font-size:11px;letter-spacing:.14em;font-weight:500}
+.header-inner .menu {color:#111}
+.wrap{max-width:1060px;padding:0 42px}
+.hero{padding-top:49px}
+.tabs {gap:10px 32px;margin-bottom:39px;border-bottom:1px solid #EAE8E6}
+.tab {color:#5A5957;font:500 10px/1.7 var(--sans);letter-spacing:.13em;transition:color .2s ease}
+.tab:hover,.tab[aria-current=true] {color:#111;border-color:#151515}
+h1,h2,h3,h4,dialog h2 {
+  font-family:var(--serif);
+  font-weight:500;
+  color:#161616;
+  letter-spacing:-.017em;
+}
+h1,#destTitle {font-size:clamp(48px,6vw,76px);line-height:1.025;margin:0 0 24px}
+h2,.section h2 {font-size:clamp(39px,4.2vw,57px);line-height:1.08}
+h3 {font-size:clamp(29px,3vw,37px);line-height:1.12}
+p,.chapter p,#signature-route .panel p:not(.form-note),#itSubtitle,#itHighlights p,
+#termsDialog p:not(.kicker),#privacyDialog p:not(.kicker) {
+  font-family:var(--sans);
+  font-size:16px;
+  line-height:1.78;
+  font-weight:400;
+  color:#30302F;
+}
+#destDescription,.lead {font:400 17px/1.8 var(--sans);max-width:780px;color:#333230}
+.kicker,.label,.inquire,.tab,.caption,.cta,.outline,.close,.quick,.fine,.meta,.form-note {
+  font-family:var(--sans);
+}
+.kicker,.label,.caption,.fine,.meta {color:#585653}
+#destMeta {font-size:11px;letter-spacing:.17em;color:#615F5D;margin-bottom:23px}
+.rule {margin:34px 0 29px;border-color:#E5E4E2}
+.under {font:500 19px/1.35 var(--serif);border-color:#151515;color:#151515;white-space:nowrap;flex:0 0 auto}
+.photo {border:0;background:#F5F4F2}
+.photo img {filter:saturate(.97) contrast(1.015)}
+.hero-photo {height:min(52vw,480px)}
+.caption {font-size:10px;line-height:1.7;letter-spacing:.14em;color:#67635F}
+.cta,.outline {font:500 11px/1.5 var(--sans);letter-spacing:.13em;padding:19px 22px}
+.cta {background:#111;color:#fff;border-color:#111}
+.cta:hover {background:#363636;color:#fff}
+.outline {background:#fff;border-color:#CBCAC7;color:#111}
+.outline:hover {background:#F7F6F4}
+.section {margin-top:108px;padding-top:60px;border-color:#E7E6E3}
+.section-head {margin-bottom:38px}
+.panel,details {background:#FAF9F7;border:1px solid #E7E5E2}
+.chapter {border-color:#E5E3E0}
+.chapter .photo {height:265px}
+.fleet-note {background:#F6F5F3;border-color:#E6E4E1}
+.fleet-note strong {font-family:var(--serif);font-size:80px;color:#111}
+.field input,.field select,.field textarea {font:400 16px/1.6 var(--sans);color:#171717;border-bottom:1px solid #999591}
+.field span {font-family:var(--sans);font-size:12px;color:#494744}
+.form-note,.fine {font-size:11px;line-height:1.7;color:#686563}
+.footer {border-color:#E8E7E5}
+.footer .brand {color:#111}
+.footer p:not(.fine) {font:400 14px/1.8 var(--sans)}
+.drawer nav a,.drawer nav button {font:500 31px/1.15 var(--serif);color:#171717}
+.drawer nav .sub {font-size:25px}
+dialog,.chat {background:#fff;border-color:#E3E1DE}
+.chat header {background:#F7F6F4}
+.feed,.message.user {font:400 14px/1.65 var(--sans)}
+.message {background:#F8F7F5}
+.message.user {background:#111;color:white}
+.chat-launch {background:#111;color:#fff;box-shadow:0 5px 22px #0002;font:500 12px/1.5 var(--sans)}
+.quick {border-color:#DAD7D4}
+button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible {outline:2px solid #111;outline-offset:3px}
+@media(min-width:640px){
+  .header-inner .brand{font-size:17px;letter-spacing:.27em}
+  .header-inner .brand small{font-size:8px;letter-spacing:.23em}
+  .header-inner .inquire{font-size:11px;letter-spacing:.14em}
+  #destTitle{font-size:clamp(52px,6vw,76px)}
+  #destDescription{font-size:17px}
+  .section h2,dialog h2{font-size:clamp(39px,4.2vw,57px)}
+  #signature-route .panel p:not(.form-note){font-size:16px}
+}
+@media(max-width:640px){
+  .header-inner{height:76px;padding:0 17px}
+  .header-inner .brand{font-size:12px;letter-spacing:.18em}
+  .header-inner .brand small{font-size:7px;letter-spacing:.08em}
+  .header-inner .inquire{font-size:10px;letter-spacing:.02em}
+  .wrap{padding:0 22px}
+  .hero{padding-top:26px}
+  .tabs{gap:7px 16px;margin-bottom:25px;padding-bottom:12px}
+  .tab{font-size:9px;letter-spacing:.08em}
+  #destTitle,h1{font-size:clamp(44px,10.5vw,57px);line-height:1.06;margin-bottom:21px}
+  .section h2,h2,dialog h2{font-size:42px}
+  h3{font-size:32px}
+  #destDescription,.lead{font-size:15px;line-height:1.78}
+  .hero-photo{height:310px}
+  .caption{gap:4px}
+  .rule{margin:28px 0 24px}
+  .section{margin-top:72px;padding-top:42px}
+  .chapter .photo{height:234px}
+  .panel{padding:19px}
+  .chat-launch{right:12px;bottom:14px}
+}
+@media(max-width:390px){
+  .header-inner .brand{font-size:11px;letter-spacing:.12em}
+  .header-inner .brand small{font-size:6.5px}
+  .header-inner .inquire{font-size:9px}
+  #destTitle,h1{font-size:43px}
+}
+/* Homepage refinements. Append after existing styles. */
+:root{--stone:#f8f8f8;--taupe:#444;--line:#ddd;--ink:#111;--sans:'DM Sans','Plus Jakarta Sans',Arial,sans-serif}
+.header-inner .brand{font-weight:500;letter-spacing:.25em}
+.header-inner .brand small{font-size:9px;letter-spacing:.18em;color:#333}
+.header-inner .inquire{border-bottom:1px solid #111;padding:6px 0}
+.wrap{max-width:1340px;padding-inline:5vw}
+.hero{padding-top:24px}
+.tabs{justify-content:center;gap:8px clamp(18px,4vw,68px);padding:0 0 12px;margin-bottom:40px}
+.tab{font-size:11px;color:#333;letter-spacing:.11em}
+#destTitle{font-weight:500;letter-spacing:-.035em;line-height:1.01;color:black;text-wrap:balance}
+#destDescription{font-size:17px;color:#222;line-height:1.7}
+#destMeta,.caption,.form-note,.fine,.label{color:#404040}
+#destMeta{font-size:12px;line-height:1.8;letter-spacing:.12em}
+#heroCta{margin:0;background:#0c0c0c;letter-spacing:.1em;font-size:12px;line-height:1.55;color:white;padding:18px 14px;text-align:center}
+#heroCta:hover{background:#323232}
+#heroNote{font-size:13px;line-height:1.55;margin:12px 0 0;text-align:center}
+#destTag{font-size:10px;text-align:right;max-width:53%}
+.panel,details,.fleet-note,.chat header,.message{background:#f8f8f8}
+.message.user{background:#111}
+.caption{letter-spacing:.08em;font-size:11px;gap:8px}
+.chat-launch{background:black;color:white}
+@media(min-width:1000px){
+#destinationContent:has(> .hero-photo){display:grid;grid-template-columns:minmax(0,44fr) minmax(0,56fr);column-gap:4.8vw;grid-template-rows:auto auto auto auto auto auto auto;align-items:center}
+#destinationContent>:is(h1,#destMeta,#destDescription,.rule,#heroCta,#heroNote){grid-column:1}
+#destTitle{font-size:clamp(52px,4.85vw,74px);margin:10px 0 22px}
+#destinationContent>.hero-photo{grid-area:1/2/6/3;height:100%;min-height:460px;position:relative;margin:0}
+#destinationContent>.hero-photo img{position:absolute;inset:0;object-fit:cover;width:100%;height:100%}
+#destinationContent>.caption{grid-column:2;grid-row:6;margin:12px 0 0;line-height:1.5;text-align:left;font-size:10px}
+#destCredit{grid-column:2;grid-row:7}
+#heroCta{grid-row:5}
+#heroNote{grid-row:6}
+.rule{margin:24px 0;padding-top:18px}
+}
+@media(max-width:999px){
+#destinationContent{display:flex;flex-direction:column;align-items:stretch}
+#destTitle{order:-4}
+#destMeta{order:-3}
+#destinationContent>.hero-photo{order:-2;margin:0 0 20px;height:clamp(216px,61vw,460px)}
+#destCredit{order:-1}
+#destinationContent>.caption{margin:0 0 20px}
+.tabs{margin-bottom:26px}
+}
+@media(max-width:640px){
+.wrap{padding:0 5.5vw}
+.header-inner{height:78px;padding:0 4vw}
+.header-inner .brand{font-size:clamp(11px,3.25vw,15px);letter-spacing:.14em}
+.header-inner .brand small{font-size:clamp(6px,1.77vw,8px);letter-spacing:.065em}
+.header-inner .inquire{font-size:10px;letter-spacing:.035em}
+.hero{padding-top:14px}
+.tabs{justify-content:space-between;gap:4px 8px;padding-bottom:7px;margin-bottom:22px}
+.tab{font-size:clamp(9px,2.55vw,11px);letter-spacing:.075em}
+.tabs .tab:first-child{text-align:center;flex-basis:100%}
+#destTitle{font-size:clamp(38px,11.1vw,60px);margin-bottom:16px;text-wrap:pretty}
+#destMeta{font-size:11px;letter-spacing:.08em;margin-bottom:18px}
+#destDescription{font-size:16px;line-height:1.63}
+.rule{padding-top:14px;margin:18px 0}
+.chat-launch{font-size:11px;bottom:10px;right:10px}
+.footer{padding-bottom:80px}
+}
+@media(max-width:999px){
+ #destinationContent #chatLaunch{position:static;align-self:center;order:2;margin:18px auto 0;background:white;color:#111;border:1px solid #111;border-radius:0;box-shadow:none;padding:12px 24px;font-size:14px}
+ #destMeta{text-wrap:balance}
+ #destTitle{text-wrap:balance}
+}
+
+</style>
+</head><body>
 <a class="skip" href="#destinations">Skip to content</a>
 <header><div class="header-inner"><button class="plain menu" id="menuOpen" aria-label="Open navigation" aria-controls="navDialog"><svg viewBox="0 0 24 18" fill="none" stroke="currentColor" stroke-width="1.35"><path d="M1 2H23M1 9H23M1 16H23"/></svg></button><a class="brand" href="#destinations">ROYAL ROAM TOURS<small>BOUTIQUE BRITISH &amp; IRISH EXCURSIONS</small></a><button class="plain inquire" data-inquire>Inquire</button></div></header>
 <main class="wrap" id="top">
