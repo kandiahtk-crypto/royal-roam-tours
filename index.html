@@ -277,6 +277,16 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,te
  #destTitle{text-wrap:balance}
 }
 
+/* Compact charter introduction on phones only. */
+@media (max-width: 640px) {
+  #private-charter > .two > div:first-child { min-width: 0; }
+  #private-charter .kicker { font-size: .75rem; line-height: 1.45; letter-spacing: .14em; margin: 0 0 .8rem; }
+  #private-charter h2 { font-size: clamp(1.75rem, 8vw, 2.125rem); line-height: 1.12; letter-spacing: -.02em; text-wrap: balance; margin: 0 0 .9rem; }
+  #private-charter > .two > div:first-child > p:not([class]) { font-size: 1rem; line-height: 1.55; margin: 0 0 1rem; }
+  #private-charter > .two > div:first-child > p.label { font-size: .75rem; line-height: 1.95; letter-spacing: .1em; margin: 0 0 1rem; }
+  #private-charter p.label br + br { display: none; }
+  #private-charter > .two > div:first-child > a.under { font-size: 1.125rem; line-height: 1.35; margin: 0; overflow-wrap: anywhere; }
+}
 </style>
 </head><body>
 <a class="skip" href="#destinations">Skip to content</a>
